@@ -1,5 +1,14 @@
 # 3d-cart-wagon
 
+Detailed wagon house, proper 3D model.
+For the file, please contact me by email.
+
+## 🚀 Technologies
+- Blender
+- 3D model
+
+## 📸 Screenshots
+
 <img width="1589" height="1197" alt="image" src="https://github.com/user-attachments/assets/16b24ed0-3352-47aa-8372-545191b93e42" />
 
 <img width="1237" height="1008" alt="image" src="https://github.com/user-attachments/assets/4b99606b-5e59-490e-8d97-fc416103752e" />
